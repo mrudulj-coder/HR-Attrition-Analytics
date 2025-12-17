@@ -1,0 +1,17 @@
+Key Insights – HR Attrition Analytics
+
+1. Overall attrition rate is ~16%, indicating a moderate but significant employee turnover that requires attention from HR leadership.
+
+2. Research & Development and Sales departments show the highest attrition, suggesting higher workload pressure, role stress, or limited growth opportunities in these teams.
+
+3. Laboratory Technicians and Sales Executives are the most attrition-prone job roles, highlighting the need for role-specific retention strategies.
+
+4. Employees working overtime have noticeably higher attrition than those without overtime, indicating potential burnout and work–life imbalance issues.
+
+5. Low-income employees experience higher attrition compared to medium and high-income groups, suggesting compensation plays a key role in retention.
+
+6. Attrition is highest among employees with 0–2 years of tenure, showing that early-stage employees are most at risk of leaving.
+
+7. Lower job satisfaction levels are strongly associated with higher attrition, reinforcing the importance of employee engagement and satisfaction initiatives.
+
+8. Despite attrition, the average tenure is around 7 years, indicating that employees who stay beyond the early years are more likely to remain long-term.
